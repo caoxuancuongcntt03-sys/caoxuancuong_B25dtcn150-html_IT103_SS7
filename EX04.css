@@ -1,0 +1,43 @@
+html {
+    text-align: center;
+}
+
+#service {
+    background-color: #F4F8F6;
+    padding: 20px;
+}
+
+h4 {
+    color: #36D6FF;
+}
+
+.box-1 {
+    display: inline-block;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.box-2  {
+    display: inline-block;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    background-color: white;
+    border-radius: 10px;
+}
+.box-3 {
+    display: inline-block;
+    position: relative;
+    top: 18px;
+    width: 250px;
+    padding: 15px;
+    /* margin: 10px; */
+    border: 1px solid #ccc;
+    background-color: white;
+    border-radius: 10px;
+}

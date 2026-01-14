@@ -1,0 +1,15 @@
+.container {
+    width: 31%;
+    height: auto;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.container h1 {
+    color: #FF6B00;
+}
+
+.container h4 {
+    color: #2DFF29;
+}

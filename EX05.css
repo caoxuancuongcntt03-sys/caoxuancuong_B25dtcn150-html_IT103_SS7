@@ -1,0 +1,58 @@
+html {
+    font-family: cursive;
+    width: 450px;
+    height: auto;
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.box-container > h1,p,hr {
+    margin: 25px;
+}
+
+.header {
+    background-color: #3BFFEF;
+    padding: 10px;
+    text-align: center;
+    border-top-left-radius: 10px;
+     border-top-right-radius: 10px;
+}
+
+.status {
+    position: relative;
+    top: 55px;
+    left: 365px;
+}
+
+.status p {
+    display: inline-block;
+    border: none;
+    border-radius: 50px;
+    padding: 4px;
+    background-color:  red;
+    color: white;
+}
+
+hr {
+    opacity: 0.4;
+}
+
+span {
+    color: #16D623;
+}
+
+.btn {
+    text-align: center;
+}
+
+.btn button {
+    background-color: #00d9ff;
+    width: 300px;
+    height: auto;
+    padding: 20px;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+}
